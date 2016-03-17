@@ -1,6 +1,6 @@
 ## Overview
 
-Theme: YOU MUST CONSTRUCT ADDITIONAL RTS GAMES
+Theme: YOU MUST CONSTRUCT ADDITIONAL RTS GAMES  
 Time: Approximately one week
 
 See the [announcement](http://ludumdare.com/compo/2016/03/02/minild-66-announcement-2/) for more information about MiniLD 66.
