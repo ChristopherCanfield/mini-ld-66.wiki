@@ -7,6 +7,8 @@ See the [announcement](http://ludumdare.com/compo/2016/03/02/minild-66-announcem
 
 ## Required Functionality
 
+*TBD*
+
 ## Plan
 
 Day 1: Application states; preliminary main menu; movable camera  
