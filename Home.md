@@ -34,6 +34,7 @@ See the [announcement](http://ludumdare.com/compo/2016/03/02/minild-66-announcem
 * Main menu
 * Movable camera
 * In-game UI
+  * Minimap
 * Unit art
 * Building art
 * Pathfinding
