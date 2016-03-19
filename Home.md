@@ -7,13 +7,25 @@ See the [announcement](http://ludumdare.com/compo/2016/03/02/minild-66-announcem
 
 ## Questions
 
+**Overview**
+
 * What time period?
 * How many unique sides?
 * Will the game have multiplayer?
 * Will the game have single player AI?
+* What games will this take inspiration from?
+
+**Economy**
+
+* How many types of resources will there be?
+* What will the resource(s) be?
+* How will the economy be managed?
+
+**Gameplay**
+
 * What will the units be?
 * What will the buildings be?
-* What games will this take inspiration from?
+* Will there be a story and missions, or only skirmishes?
 
 ## Functionality
 
