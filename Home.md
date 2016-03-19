@@ -42,6 +42,6 @@ Day 1: Application states; preliminary main menu; movable camera
 Day 2: Prototype unit; can select unit; prototype building; can select building; can build building  
 Day 3: Unit moves to target; *More TBD...*  
 Day 4: Preliminary AI; *More TBD...*  
-Day 5: Final AI; *More TBD...*
-Day 6: Testing; Multiplayer?
+Day 5: Final AI; *More TBD...*  
+Day 6: Testing; Multiplayer?  
 Day 7: Final testing; package game for various platforms; post game  
