@@ -50,7 +50,7 @@ See the [announcement](http://ludumdare.com/compo/2016/03/02/minild-66-announcem
 
 ## Plan
 
-Pre Day 1: Design; determine technology
+Pre Day 1: Design; decide on technology
 Day 1: Application states; preliminary main menu; movable camera  
 Day 2: Prototype unit; can select unit; prototype building; can select building; can build building  
 Day 3: Unit moves to target; *More TBD...*  
