@@ -13,7 +13,9 @@ See the [announcement](http://ludumdare.com/compo/2016/03/02/minild-66-announcem
 * How many unique sides?
 * Will the game have multiplayer?
 * Will the game have single player AI?
+  * A: Yes, if time permits.
 * What games will this take inspiration from?
+  * A: Command & Conquer series; Warcraft series
 
 **Economy**
 
@@ -26,6 +28,13 @@ See the [announcement](http://ludumdare.com/compo/2016/03/02/minild-66-announcem
 * What will the units be?
 * What will the buildings be?
 * Will there be a story and missions, or only skirmishes?
+
+**Technology**
+
+* What engine or framework will be used?
+  * A: jMonkey
+* What platforms will be targeted?
+  * A: Windows; Mac OS X and Linux if time permits.
 
 ## Functionality
 
