@@ -12,8 +12,9 @@ See the [announcement](http://ludumdare.com/compo/2016/03/02/minild-66-announcem
 * What time period?
 * How many unique sides?
 * Will the game have multiplayer?
+  * Yes, if time permits.
 * Will the game have single player AI?
-  * A: Yes, if time permits.
+  * A: Yes. At a minimum, it should have scripted missions. If time permits, it should have single-player skirmishes.
 * What games will this take inspiration from?
   * A: Command & Conquer series; Warcraft series
 
